@@ -1,6 +1,6 @@
 # Redmi Turbo 4 Pro / Adreno 825 validation plan
 
-Proposed test plan, not measured device performance. Preserve original game dump. Verified upstream Android executable profile: CUSA00552 01.00, SHA-256 e5f0aa322f60bd90637cc10d83de08c77885b1921084021c630e04ed3d6febf7; verify against the selected release.
+Proposed test plan, not measured device performance. Preserve original game dump. Compatibility is release-specific: the historical Android README verifies CUSA00552 01.00. Upstream release notes state v0.2.0 requires game update 1.11 and blocks 1.00; v0.2.1 adds CUSA00557 (1.11) compatibility fixes. Use a compatible 1.11 personal PS4 dump for the public v0.2.1 APK baseline; do not treat the old README as current. The development branch Gradle file declares 0.2.0, so exact parity with public 0.2.1 is unverified. Source: https://github.com/erickmendes22/tlou-remastered-android/releases
 
 ## Baseline
 - Record RAM capacity, free storage, Android build, GPU driver, APK version and executable hash.
